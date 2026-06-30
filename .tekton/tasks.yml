@@ -1,0 +1,10 @@
+tasks:
+  - name: cleanup
+    image: alpine
+    script: |
+      rm -rf *
+
+  - name: test
+    image: python
+    script: |
+      pytest
